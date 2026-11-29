@@ -11,6 +11,7 @@ params:
   institution_short: "Campbell Law"
   email: "smith-morgan@campbell.edu"
   photo: "images/headshot.jpg"
+  cv: "files/smith-morgan-cv.pdf"
   description: "Luke Smith Morgan is an Assistant Professor of Law at Campbell University's Norman A. Wiggins School of Law, writing on the First and Second Amendments, democracy, and constitutional doctrine."
   profiles:
     - name: SSRN
@@ -47,6 +48,9 @@ menus:
     - name: Bio
       pageRef: /bio
       weight: 50
+    - name: C.V.
+      url: /files/smith-morgan-cv.pdf
+      weight: 60
 
 markup:
   goldmark:

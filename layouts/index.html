@@ -7,7 +7,7 @@
       <p class="profile-role">{{ site.Params.title }}<br>{{ site.Params.institution }}</p>
       <p class="profile-contact"><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
       <p class="profile-links">
-        <a href="{{ "bio/" | relURL }}">Bio</a>
+        <a href="{{ "bio/" | relURL }}">Bio</a> <span aria-hidden="true">·</span> <a href="{{ site.Params.cv | relURL }}">C.V.</a>
         {{- range first 2 site.Params.profiles }} <span aria-hidden="true">·</span> <a href="{{ .url }}">{{ .name }}</a>{{ end }}
       </p>
     </div>

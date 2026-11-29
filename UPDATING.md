@@ -21,6 +21,7 @@ Every change is saved as a checkpoint in GitHub, so any change can be undone ("r
 | Coursebooks | `data/coursebooks.yaml` |
 | Research areas (homepage sidebar) | `data/research_areas.yaml` |
 | Bio text | `content/bio.md` |
+| C.V. (linked in the menu and the homepage sidebar) | `static/files/smith-morgan-cv.pdf` |
 | Headshot | `static/images/headshot.jpg` |
 
 ## Editing on GitHub directly (optional)

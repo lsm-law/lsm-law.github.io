@@ -49,7 +49,3 @@ courses:
         items:
           - label: "Final Exam, Summer 2026"
             file: "files/teaching/conlaw2-final-exam-summer-2026.pdf"
-
-  - name: "Constitutional Law I (Structure)"
-    slug: constitutional-law-1
-    terms: "Spring 2027"

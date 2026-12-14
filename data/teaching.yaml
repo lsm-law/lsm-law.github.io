@@ -7,6 +7,8 @@ courses:
     materials:
       - group: Final Exams
         items:
+          - label: "Final Exam, Fall 2026"
+            file: "files/teaching/civpro-final-exam-fall-2026.pdf"
           - label: "Final Exam, Spring 2026"
             file: "files/teaching/civpro-final-exam-spring-2026.pdf"
           - label: "Final Exam, Fall 2025"
@@ -30,6 +32,8 @@ courses:
     materials:
       - group: Final Exams
         items:
+          - label: "Final Exam, Fall 2026"
+            file: "files/teaching/fedcourts-final-exam-fall-2026.pdf"
           - label: "Final Exam, Spring 2026"
             file: "files/teaching/fedcourts-final-exam-spring-2026.pdf"
 
